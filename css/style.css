@@ -936,3 +936,24 @@ footer a:hover {
     font-size: 15px;
   }
 }
+
+/* Faqat "Попробовать снова" tugmasi (empty-state ichida) */
+.empty-state .btn-primary {
+  width: fit-content;
+  height: auto;
+  min-height: 44px;
+  padding: 10px 28px;
+  margin-inline: auto;
+  white-space: nowrap;
+  line-height: 1.2;
+}
+
+@media (max-width: 640px) {
+  .empty-state .btn-primary {
+    width: fit-content;
+    height: auto;
+    min-height: 44px;
+    font-size: 15px;
+    padding: 10px 28px;
+  }
+}
