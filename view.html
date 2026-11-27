@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="uz">
+<html lang="ru">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -18,7 +18,7 @@
   </head>
   <body>
     <div class="site-logo">
-      <img src="./files/logo.png" alt="Loading . . ." />
+      <img src="./files/logo.png" alt="Загрузка . . ." />
     </div>
 
     <a
@@ -49,14 +49,14 @@
     </a>
 
     <div class="view-shell container">
-      <!-- Fayl topilganda ko'rsatiladi -->
+      <!-- Показывается, когда файл найден -->
       <div class="doc-card" id="docFound" hidden>
         <div class="doc-frame-wrap">
           <div id="pdfContainer" class="pdf-container"></div>
         </div>
       </div>
 
-      <!-- Fayl topilmaganda ko'rsatiladi -->
+      <!-- Показывается, когда файл не найден -->
       <div class="doc-card" id="docNotFound" hidden>
         <div class="empty-state">
           <div class="icon-wrap">
@@ -65,17 +65,17 @@
               <circle cx="12" cy="12" r="9" />
             </svg>
           </div>
-          <h2 data-i18n="not_found_title">Файл табылган жок</h2>
+          <h2 data-i18n="not_found_title">Файл не найден</h2>
           <p data-i18n="not_found_desc">
-            Киргизилген ID туура эмес же мындай файл жок. ID номерин текшерип,
-            кайра аракет кылып көрүңүз.
+            Введённый ID неверен или такого файла не существует. Проверьте
+            номер ID и попробуйте снова.
           </p>
           <a
             href="index.html"
             data-internal
             class="btn btn-primary"
             data-i18n="retry_btn"
-            >Кайра аракет кылуу</a
+            >Попробовать снова</a
           >
         </div>
       </div>
@@ -83,7 +83,6 @@
 
     <script src="js/data.js"></script>
     <script src="js/view.js"></script>
-    <!-- <script src="js/i18n.js"></script> -->
     <script src="js/pulse.js"></script>
   </body>
 </html>
