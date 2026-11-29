@@ -50,5 +50,13 @@ const PDF_FILES = [
   {
     id: 'bd51fa80-179e-451f-9cb6-be9079006733',
     fileUrl: 'files/Камбарова_Г.pdf'
+  },
+  {
+    id: "597a8ae8-4498-4305-af9b-565226458cdc",
+    fileUrl: 'files/AbdupattaevaAyzadakhonMuhammadkizi.pdf'
+  },
+  {
+    id: "cde57bc7-10ac-4534-b6e7-fe0e2445fd43",
+    fileUrl: 'files/Каюмова.pdf'
   }
 ];
