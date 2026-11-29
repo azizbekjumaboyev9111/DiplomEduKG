@@ -53,7 +53,7 @@ const PDF_FILES = [
   },
   {
     id: "597a8ae8-4498-4305-af9b-565226458cdc",
-    fileUrl: 'files/AbdupattaevaAyzadakhonMuhammadkizi.pdf'
+    fileUrl: 'files/Ayzadakhon.pdf'
   },
   {
     id: "cde57bc7-10ac-4534-b6e7-fe0e2445fd43",
